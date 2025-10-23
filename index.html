@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Cadastro - Valorant</title>
+  </head>
+  <body>
+    <main>
+      <section class="form-container">
+        <h1>CADASTRO</h1>
+        <form>
+          <input
+            type="text"
+            placeholder="NOME DO USUÁRIO"
+            required
+            pattern="^[A-Za-zÀ-ÿ\s-]{3, 16}$"
+            title="O nome de usuário deve ter no máximo 16 caracteres"
+          />
+          <input
+            type="email"
+            placeholder="EMAIL"
+            required
+            pattern="^[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$"
+            title="Por favor, insira um e-mail válido"
+          />
+          <input type="password" placeholder="SENHA" required />
+
+          <div class="linha">
+            <input
+              type="text"
+              placeholder="03/06/2000"
+              name="data"
+              class="nascimento"
+            />
+            <input
+              type="tel"
+              placeholder="(xx) xxxxx-xxxx"
+              name="telefone"
+              pattern="^\(?\d{2}\)?\s?\d{4,5}-?\d{4}$"
+              title="Por favor, insira seu telefone"
+            />
+          </div>
+
+          <label for="termos">
+            <input id="termos" type="checkbox" required />
+            Aceito os <a href="#">termos de uso</a> e
+            <a href="#">política de privacidade</a>*
+          </label>
+          <button type="submit">Cadastrar</button>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+@mixin reset() {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+* {
+    @include reset;
+}
+
+main {
+    background-image: url("./img/valorant.jpg");
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding-top: 170px;
+}
+
+.form-container {
+    background-color: #fff;
+    width: 32vw;
+    display: inline-block;
+    padding: 60px 30px;
+    border-radius: 34px;
+    
+    h1 {
+        margin-bottom: 25px;
+        font-size: 2rem;
+    }
+    
+    form {
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        input[type="tel"] {
+            display: block;
+            width: 75%;
+            padding: 10px;
+            border-radius: 8px;
+            margin-left: 70px;
+            margin-bottom: 20px;
+            font-size: 1.25rem;
+            border: solid 1px #888;
+            outline: none;
+        }
+
+        .linha {
+            margin-bottom: 20px;
+            text-align: center;
+
+            .nascimento {
+                width: 25%;
+                margin-right: 65px;
+            }
+
+            input {
+                display: inline-block;
+                width: calc(37% - 5px);
+                margin: 0 5px 15px;
+            }
+        }
+
+        label {
+            font-size: 1.25rem;
+            color: #4B5563;
+            a {
+                text-decoration: none;
+                color: #1D4ED8;
+            }
+        }
+        button {
+            display: block;
+            background-color: #CC4343;
+            color: #fff;
+            margin: 0 auto;
+            margin-top: 30px;
+            padding: 10px;
+            font-size: 2rem;
+            font-weight: 700;
+            width: 60%;
+            border-radius: 20px;
+            border: none;
+            cursor: pointer;
+            transition: 0.5s;
+        }
+
+        button:hover {
+            background-color: #B22222;
+            transition: 0.5s;
+        }
+    }
+}
